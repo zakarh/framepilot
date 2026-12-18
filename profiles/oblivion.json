@@ -1,0 +1,32 @@
+{
+  "title": "Oblivion",
+  "prompt": "approach the gate",
+  "instructions": "The Elder Scrolls IV Oblivion Remastered on PC. Use WASD to move and Shift with forward movement to sprint. Aim the center crosshair with mouse.move. Interact only with the intended target in reach. Use sneak and menu actions alone with movement and Shift released. Choose shortcut slots only when their assignments are known. Movement and blocking are held for a short step. Other actions are taps. Idle on loading screens, overlays, unrelated windows or unclear prompts.",
+  "bindings": {"w":"w","a":"a","s":"s","d":"d","shift":"shift"},
+  "actions": {
+    "interact": "e",
+    "jump": "space",
+    "toggle_sneak": "ctrl_l",
+    "draw_or_sheathe_weapon": "f",
+    "attack": "button.left",
+    "block": "button.right",
+    "cast_spell": "c",
+    "shortcut_1": "1",
+    "shortcut_2": "2",
+    "shortcut_3": "3",
+    "shortcut_4": "4",
+    "shortcut_5": "5",
+    "shortcut_6": "6",
+    "shortcut_7": "7",
+    "shortcut_8": "8",
+    "journal": "tab",
+    "character": "f1",
+    "inventory": "i",
+    "magic": "f3",
+    "map": "m",
+    "quests": "f6",
+    "wait": "t",
+    "back": "esc"
+  },
+  "look": 18
+}

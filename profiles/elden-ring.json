@@ -1,0 +1,24 @@
+{
+  "title": "ELDEN RING",
+  "prompt": "Approach the nearest visible landmark by a safe route. Avoid unnecessary combat.",
+  "instructions": "Elden Ring on PC, on foot. Use WASD for a short step and mouse.move to look around. Choose sprint with a WASD direction and Shift released to hold Space and run across clear ground. Allow room to stop and conserve stamina near enemies. Dodge taps Space to roll with a direction or backstep without movement. When navigating, turn to find a path if the destination is out of view. Avoid ledges and hostile groups. Interact only when the intended prompt is visible. Toggle lock-on only for a visible enemy. Attack uses the right-hand weapon. Guard uses the left-hand equipment. Use Shift only with attack for a strong attack or with guard for a skill. Use items only when identified and requested. Switch gear, spells or items and open the map or menu only when requested, with movement and Shift released. Idle on menus, loading screens, overlays or unclear scenes.",
+  "bindings": {"w":"w","a":"a","s":"s","d":"d","shift":"shift"},
+  "actions": {
+    "interact": "e",
+    "jump": "f",
+    "dodge": "space",
+    "sprint": "space",
+    "toggle_crouch": "x",
+    "toggle_lock_on": "q",
+    "attack": "button.left",
+    "guard": "button.right",
+    "use_item": "r",
+    "switch_spell": "up",
+    "switch_item": "down",
+    "switch_left_hand": "left",
+    "switch_right_hand": "right",
+    "map": "g",
+    "menu": "esc"
+  },
+  "look": 18
+}
