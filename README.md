@@ -1,5 +1,7 @@
 # framepilot
 
+Experimental project - May not work as expected.
+
 framepilot sends a game screenshot and a goal to the OpenAI Responses API
 to choose the next move. It checks the response against your allowed controls
 and prints the proposed keyboard and mouse inputs as JSON.
